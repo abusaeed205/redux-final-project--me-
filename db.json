@@ -1,0 +1,104 @@
+{
+  "users": [
+    {
+      "id": "670f",
+      "name": "Nolan ",
+      "email": "leredipas@mailinator.com",
+      "age": "6",
+      "gender": "male",
+      "city": "Explicabo Sit dolor",
+      "isActive": false,
+      "isActice": true
+    },
+    {
+      "id": "0024",
+      "name": "Quon Bass",
+      "email": "bopisyw@mailinator.com",
+      "age": "22",
+      "gender": "male",
+      "city": "Autem illo molestiae",
+      "isActive": false
+    },
+    {
+      "id": "bfa3",
+      "name": "Calvin Ramsey",
+      "email": "wekilokola@mailinator.com",
+      "age": "8",
+      "gender": "female",
+      "city": "Facilis est odio nu",
+      "isActive": false
+    },
+    {
+      "id": "3fb9",
+      "name": "Indigo Mccarty",
+      "email": "caxatuhuz@mailinator.com",
+      "age": "54",
+      "gender": "male",
+      "city": "Sint voluptate totam",
+      "isActive": false
+    },
+    {
+      "id": "c54e",
+      "name": "Philip Marquez",
+      "email": "dyniqu@mailinator.com",
+      "age": "35",
+      "gender": "female",
+      "city": "Ut nihil ad eaque an",
+      "isActive": false
+    },
+    {
+      "id": "0792",
+      "name": "Aiko Torres",
+      "email": "wusakod@mailinator.com",
+      "age": "34",
+      "gender": "male",
+      "city": "Anim minus officia c",
+      "isActive": false
+    },
+    {
+      "id": "038e",
+      "name": "Beck White",
+      "email": "forubesi@mailinator.com",
+      "age": "20",
+      "gender": "male",
+      "city": "Qui pariatur Ration",
+      "isActive": false
+    },
+    {
+      "id": "9689",
+      "name": "Sheila Duran",
+      "email": "rygywa@mailinator.com",
+      "age": "23",
+      "gender": "female",
+      "city": "Aliquip reiciendis p",
+      "isActive": false
+    },
+    {
+      "id": "24cc",
+      "name": "Ulric Oneil",
+      "email": "tutekekywe@mailinator.com",
+      "age": "40",
+      "gender": "male",
+      "city": "Rem consequat Non d",
+      "isActive": false
+    },
+    {
+      "id": "24a6",
+      "name": "Genevieve Russo",
+      "email": "lewylox@mailinator.com",
+      "age": "26",
+      "gender": "male",
+      "city": "Facilis est providen",
+      "isActive": false
+    },
+    {
+      "id": "a3cb",
+      "name": "Abel Stephens",
+      "email": "zetagisoj@mailinator.com",
+      "age": "72",
+      "gender": "female",
+      "city": "Sed velit in amet v",
+      "isActive": false
+    }
+  ]
+}
